@@ -13,4 +13,4 @@ The app loads data from cache at first (so it's fast), then fetches fresh data f
 
 **Caching**: Data is cached for 5 minutes. After that, it's considered stale and triggers a network refresh. And i have used Sqflite database for this.
 
-**Delays in Data fetching**: At First when user comes i gets products from cache and shows Fetched From Cache status for 2 seconds. Then i hit mock api and it shows Fetching from Network for 2 seconds and then after 2 seconds it shows Data Fetched.# go_dating_task
+**Delays in Data fetching**: At First when user comes i gets products from cache and shows Fetched From Cache status for 2 seconds. Then i hit mock api and it shows Fetching from Network for 2 seconds and then after 2 seconds it shows Data Fetched.
